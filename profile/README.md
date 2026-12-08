@@ -6,4 +6,4 @@ Short trainings, in person and by videoconference and recorded, for CREST member
 - 💬 **Discussions** — ask questions, share uses, propose training topics: <https://github.com/orgs/crest-science/discussions>
 - ✍️ **Contribute** — <https://crest-science.github.io/contribute.html>
 
-Organizers: Nicolas Brosse, Émilien Schultz.
+Organizers: Émilien Schultz, Nicolas Brosse, Tristan Duchenne, Jonathan Garson, Florian Grosset-Touba.
